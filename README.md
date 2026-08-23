@@ -1,8 +1,8 @@
 # Homepage
 
 
-[Demo](Images/download.gif)
-![[download.gif|218x172]]
+<img src="Images/download.gif" width="600">
+![[download.gif|288x227]]
 
 
 --- 
