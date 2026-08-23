@@ -12,3 +12,4 @@ banner_y: "90"
 - write down synonyms and anonyms
 ---
 #adj [[temporary|temporary]]
+#noun [[revision|revision]]
